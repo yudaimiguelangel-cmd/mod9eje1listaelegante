@@ -1,0 +1,163 @@
+:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --primary: #6366f1;
+    --text: #0f172a;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --radius: 14px;
+    --transition: 0.25s ease;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #6366f1, #22c55e);
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+
+.app {
+    width: 100%;
+    max-width: 460px;
+    padding: 1rem;
+}
+
+.card {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 1.8rem;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+    transition: var(--transition);
+}
+
+/* HEADER */
+.header h1 {
+    font-size: 1.6rem;
+    color: var(--text);
+}
+
+.header p {
+    margin-top: 0.2rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.font-selector {
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.font-selector select {
+    padding: 0.4rem 0.6rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    cursor: pointer;
+}
+
+/* INPUT */
+.input-area {
+    margin-top: 1.4rem;
+    display: flex;
+    gap: 0.6rem;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 0.7rem 0.8rem;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    font-size: 0.95rem;
+}
+
+.input-area button {
+    padding: 0.7rem 1rem;
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.input-area button:hover {
+    opacity: 0.9;
+}
+
+/* INFO */
+.info {
+    margin: 1rem 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* LIST */
+.list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.list li {
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: var(--transition);
+}
+
+.list li:hover {
+    background: var(--bg);
+}
+
+.list li.completed span {
+    text-decoration: line-through;
+    color: var(--muted);
+}
+
+.list span {
+    flex: 1;
+    cursor: pointer;
+}
+
+/* ACTIONS */
+.actions {
+    display: flex;
+    gap: 0.4rem;
+}
+
+.actions button {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 1.2rem;
+    text-align: center;
+}
+
+footer button {
+    background: none;
+    border: none;
+    color: var(--muted);
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+footer button:hover {
+    color: var(--text);
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Elegante</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+    <section class="card">
+        <header class="header">
+            <h1>📝 Lista Elegante</h1>
+            <p>Organiza tus ideas con estilo</p>
+
+            <!-- Selector de tipografía -->
+            <div class="font-selector">
+                <label for="fontSelect">Tipografía:</label>
+                <select id="fontSelect">
+                    <option value="Inter">Inter (Moderna)</option>
+                    <option value="Poppins">Poppins (Creativa)</option>
+                    <option value="Playfair Display">Playfair (Editorial)</option>
+                </select>
+            </div>
+        </header>
+
+        <div class="input-area">
+            <input id="itemInput" type="text" placeholder="Añadir nuevo item...">
+            <button id="addBtn">Añadir</button>
+        </div>
+
+        <div class="info">
+            <span>Total: <strong id="itemCount">0</strong></span>
+        </div>
+
+        <ul id="itemList" class="list"></ul>
+
+        <footer>
+            <button id="clearAll">Limpiar lista</button>
+        </footer>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
